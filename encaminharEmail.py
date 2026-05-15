@@ -30,7 +30,7 @@ def enviar (produtos):
     email=''
     senha=''
 
-    msg = MIMEText(html, "html")
+    msg = MIMEText(html, 'html')
 
     msg['Subject'] =''
     msg['From'] = email

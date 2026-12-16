@@ -1,5 +1,4 @@
 import requests#Fazer as requisições das API
-
 from datetime import datetime
 
 

@@ -1,10 +1,9 @@
 import os
 import smtplib
 import ssl
-
+from dotenv import load_dotenv
 from templates.email_template import html_agro_price
 from email.mime.text import MIMEText 
-from dotenv import load_dotenv
 
 load_dotenv()
 

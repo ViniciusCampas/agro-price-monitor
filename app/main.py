@@ -1,7 +1,6 @@
 import time
-
-from services.email_service import send_email
 from services.api_service import format_products
+from services.email_service import send_email
 from services.price_monitor import alter_price
 
 

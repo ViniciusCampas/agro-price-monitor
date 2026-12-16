@@ -158,5 +158,3 @@ Nova tentativa em 30 minutos.
 ## Licença
 
 Distribuído sob a licença descrita no arquivo [LICENSE](LICENSE).
- 
->>>>>>> fcb7d23 (chore: adicionar licença MIT)

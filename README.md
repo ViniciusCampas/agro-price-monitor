@@ -147,17 +147,6 @@ Nova tentativa em 30 minutos.
  
 ---
  
-## Possíveis melhorias
- 
-- Registrar logs em arquivo com o módulo `logging`
-- Informar no e-mail quais produtos mudaram e a variação percentual
-- Permitir configurar o intervalo de consulta pelo `.env`
-- Guardar o último preço em arquivo para não reenviar e-mail ao reiniciar
-- Rodar em segundo plano (agendador do sistema ou Docker)
-- Adicionar testes automatizados
- 
----
- 
 ## Autor
  
 **Vinicius Camparini Siqueira**

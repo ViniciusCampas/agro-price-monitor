@@ -151,7 +151,6 @@ Nova tentativa em 30 minutos.
  
 **Vinicius Camparini Siqueira**
 [GitHub](https://github.com/ViniciusCampas) · [LinkedIn](https://linkedin.com/in/viniciuscamparini)
-<<<<<<< HEAD
  
 =======
 
